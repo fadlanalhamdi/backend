@@ -1,0 +1,64 @@
+# --- Informasi Umum ---
+Terdapat tiga site utama dalam data ini, yaitu TTCPONTIANAK, TTCBANJARBARU, dan TTCBALIKPAPAN.
+
+# --- Inventaris Site: TTCPONTIANAK ---
+Di site TTCPONTIANAK lantai 2, terdapat sebuah WLC Aruba 7005 di ruang Server MSC pada koordinat X:21 Y:37 Z:1.
+Di site TTCPONTIANAK lantai 2, terdapat dua unit Router HPE MSR3012 AC di ruang Server MSC pada koordinat X:21 Y:37 Z:1.
+Di site TTCPONTIANAK lantai 2, terdapat empat unit Switch Aruba 2930M di ruang Server MSC pada koordinat X:21 Y:37 Z:1.
+Di site TTCPONTIANAK lantai 2, terdapat dua unit UPS Smart UPS 3000 APC di ruang Server MSC pada koordinat X:21 Y:37 Z:1.
+Di site TTCPONTIANAK lantai 2, terdapat sebuah Switch CATALYST 3560 di ruang Server MSC pada koordinat X:20 Y:14 Z:01.
+Di site TTCPONTIANAK lantai 2, terdapat dua unit server LENOVO SR650 7X06 untuk aplikasi LBA di ruang Server MSC.
+Di site TTCPONTIANAK lantai 2, terdapat sebuah ROUTER CISCO 2600S di ruang Server MSC pada koordinat X:20 Y:14 Z:01.
+Di site TTCPONTIANAK lantai 2, terdapat sebuah UPS SMART UPS 2200 APC di ruang Server MSC pada koordinat X:20 Y:14 Z:01.
+Di site TTCPONTIANAK lantai 2, terdapat dua unit Storage HP DL380 GEN10 di ruang Server MSC pada koordinat X:20 Y:20 Z:01.
+Di site TTCPONTIANAK lantai 2, terdapat sebuah Data Center DELL Poweredge R750 di ruang Server MSC.
+Di site TTCPONTIANAK lantai 2, terdapat dua unit Switch CISCO CATALYST 9300 di ruang Server MSC.
+Di site TTCPONTIANAK lantai 2, terdapat sebuah Data Center AS7712-32X dari Edgecore Networks di ruang Server MSC.
+
+# --- Inventaris Site: TTCBANJARBARU ---
+Di site TTCBANJARBARU lantai 2, terdapat sebuah UPS APC 10KVA di Room VAS_IN pada rak L2R4B2R5.
+Di site TTCBANJARBARU lantai 2, terdapat empat unit switch SW HUAWEI CE5850-48T di Room VAS_IN pada rak L2R4B2R4.
+Di site TTCBANJARBARU lantai 2, terdapat dua unit Router HUAWEI NE40E di Room VAS_IN pada rak L2R4B2R4.
+Di site TTCBANJARBARU lantai 2, terdapat sebuah WLC ARUBA 7005 di Room VAS_IN pada rak L2R4B2R3.
+Di site TTCBANJARBARU lantai 2, terdapat sebuah Router HPE MSR3012 di Room VAS_IN pada rak L2R4B2R3.
+Di site TTCBANJARBARU lantai 2, terdapat sebuah Router HP A-RPS800 di Room VAS_IN pada rak L2R4B2R3.
+Di site TTCBANJARBARU lantai 2, terdapat dua unit switch ARUBA SW 2930M di Room VAS_IN pada rak L2R4B2R3.
+Di site TTCBANJARBARU lantai 2, terdapat sebuah Storage HP PROLIANT DL380 G7 di Room VAS_IN pada rak L2R4B2R3.
+Di site TTCBANJARBARU lantai 2, terdapat sebuah switch CISCO SW CATALYST 3560G di Room VAS_IN pada rak L2R4B2R2.
+Di site TTCBANJARBARU lantai 2, terdapat sebuah Storage HP DL380 G3 yang merupakan SERVER DORA OLD di Room VAS_IN.
+Di site TTCBANJARBARU lantai 2, terdapat sebuah sensor APC NetBotz Rack Monitor 550 di Room VAS_IN.
+Di site TTCBANJARBARU lantai 2, terdapat sebuah sensor APC NetBotz Sensor Pod di Room VAS_IN.
+Di site TTCBANJARBARU lantai 2, terdapat sebuah PABX AVAYA G450 di Room VAS_IN pada rak L2R4B2R1.
+Di site TTCBANJARBARU lantai 2, terdapat dua unit Storage LENOVO SR650 7X06 untuk LBA di Room VAS_IN.
+Di site TTCBANJARBARU lantai 2, terdapat tiga unit Storage HPE DL380 GEN10 di Room VAS_IN pada rak L2R4B3R5.
+Di site TTCBANJARBARU lantai 2, terdapat sebuah Data Center DELL Poweredge R750 di Room VAS_IN pada rak L2R4B3R5.
+Di site TTCBANJARBARU lantai 2, terdapat dua unit switch cisco 9300 di Room VAS_IN pada rak L2R4B3R5.
+Di site TTCBANJARBARU lantai 2, terdapat sebuah switch Garland di Room VAS_IN pada rak L2R4B3R5.
+
+# --- Inventaris Site: TTCBALIKPAPAN ---
+Di site TTCBALIKPAPAN lantai 3, terdapat sebuah PC CONSOLE di ruangan VAS IN pada koordinat x:59 y:16 z:01.
+Di site TTCBALIKPAPAN lantai 3, terdapat sebuah IBM STORAGE di ruangan VAS IN pada koordinat x:59 y:16 z:01.
+Di site TTCBALIKPAPAN lantai 3, terdapat sebuah DELL STORAGE di ruangan VAS IN pada koordinat x:59 y:16 z:01.
+Di site TTCBALIKPAPAN lantai 3, terdapat tiga unit HP SERVER di ruangan VAS IN.
+Di site TTCBALIKPAPAN lantai 3, terdapat sebuah perangkat INFOBLOX di ruangan VAS IN.
+Di site TTCBALIKPAPAN lantai 3, terdapat sebuah perangkat BLUECOAT di ruangan VAS IN.
+Di site TTCBALIKPAPAN lantai 3, terdapat sebuah CISCO SWITCH di ruangan VAS IN.
+Di site TTCBALIKPAPAN lantai 3, terdapat sebuah server NOKIA IP560 dengan nomor HOP090926 di ruangan VAS IN.
+Di site TTCBALIKPAPAN lantai 3, terdapat sebuah PC SERVER IBM di ruangan VAS IN.
+Di site TTCBALIKPAPAN lantai 3, terdapat sebuah DELL SERVER di ruangan VAS IN.
+Di site TTCBALIKPAPAN lantai 3, terdapat dua unit PC LENOVO di ruangan VAS IN.
+Di site TTCBALIKPAPAN lantai 3, terdapat sebuah PC IBM di ruangan VAS IN.
+Di site TTCBALIKPAPAN lantai 3, terdapat sebuah PC ENLIGHT di ruangan VAS IN.
+Di site TTCBALIKPAPAN lantai 3, terdapat sebuah PC DELL di ruangan VAS IN.
+Di site TTCBALIKPAPAN lantai 3, terdapat empat unit DELL SERVER BCP dengan nomor IT000130492 di ruangan VAS IN.
+Di site TTCBALIKPAPAN lantai 3, terdapat dua unit DELL SERVER BCP di NEW RACK ruangan VAS IN.
+Di site TTCBALIKPAPAN lantai 3, terdapat sebuah perangkat CISCO BCP di NEW RACK ruangan VAS IN.
+Di site TTCBALIKPAPAN lantai 3, terdapat sebuah perangkat IXIA BCP di NEW RACK ruangan VAS IN.
+Di site TTCBALIKPAPAN lantai 2, terdapat dua unit UPS APC di ruangan CORE pada koordinat x:64 y:37 z:01.
+Di site TTCBALIKPAPAN lantai 2, terdapat sebuah DELL CONSOLE di ruangan CORE.
+Di site TTCBALIKPAPAN lantai 2, terdapat sebuah IBM PC di ruangan CORE.
+Di site TTCBALIKPAPAN lantai 2, terdapat sebuah SUN SWITCH di ruangan CORE.
+Di site TTCBALIKPAPAN lantai 2, terdapat sebuah AVAYA PABX di ruangan CORE.
+Di site TTCBALIKPAPAN lantai 4, terdapat dua unit ARUBA SWITCH dengan PO Number 10525 di area NEW BUILD.
+Di site TTCBALIKPAPAN lantai 4, terdapat dua unit CATALYST 2960 di area NEW BUILD.
+Di site TTCBALIKPAPAN lantai 4, terdapat dua unit CATALYST 2950 di area NEW BUILD.
